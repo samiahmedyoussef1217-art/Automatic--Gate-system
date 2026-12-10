@@ -1,0 +1,33 @@
+Automatic Gate System
+
+Project Description
+
+This project is an automatic gate system using Arduino. The gate opens automatically when an object is detected within 15 cm.
+
+Components Used
+
+- Arduino Uno
+- Ultrasonic Sensor (HC-SR04)
+- Servo Motor
+- Buzzer
+- Jumper Wires
+
+How It Works
+
+1. The ultrasonic sensor detects nearby objects.
+2. When an object is detected within 15 cm, the servo motor opens the gate.
+3. The buzzer produces a short warning sound.
+4. The gate remains open while the object is detected.
+5. When the object moves away, the gate closes.
+
+Programming
+
+- Arduino C++
+- Servo Library
+
+Project Settings
+
+- Detection Distance: 15 cm
+- Gate Opening Angle: 90 degrees
+- Gate Closing Angle: 0 degrees
+- Opening Duration: 3 seconds
